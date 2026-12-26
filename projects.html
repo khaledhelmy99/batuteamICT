@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مشاريع Team ICT في الويب وقواعد البيانات و C++‎ مع البحث والتصفية.">
+  <title>Team ICT | المشاريع</title>
+  <link rel="icon" href="images/web.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Team ICT</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="القائمة" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">عنا</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">المشاريع</a></li>
+          <li><a href="project-detail.html">تفاصيل المشروع</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle">الوضع الليلي</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="page-title">المشاريع والأعمال</h1>
+      <label for="search">ابحث في المشاريع</label>
+      <input type="search" id="search" placeholder="اكتب اسم المشروع">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="database">Database</button>
+        <button class="filter-btn" data-filter="cpp">C++‎</button>
+      </div>
+      <p id="noResults" hidden>لا توجد مشاريع مطابقة.</p>
+      <div class="cards-grid">
+        <article class="card project-item" data-category="web">
+          <img src="images/web.jpg" alt="رسم لنافذة متصفح بداخلها أقسام صفحة" width="800" height="450">
+          <span class="tag">Web</span>
+          <h3>موقع Team ICT</h3>
+          <p>موقع متعدد الصفحات متجاوب مع الوضع الليلي وفلترة المشاريع.</p>
+          <a href="project-detail.html?id=portfolio" class="text-link">عرض التفاصيل</a>
+        </article>
+        <article class="card project-item" data-category="database">
+          <img src="images/database.jpg" alt="رسم لقاعدة بيانات بجوار جدول سجلات" width="800" height="450">
+          <span class="tag">Database</span>
+          <h3>قاعدة بيانات المرضى (SQL)</h3>
+          <p>جدول patients به 10 سجلات واستعلام الأعمدة الأساسية.</p>
+          <a href="project-detail.html?id=database" class="text-link">عرض التفاصيل</a>
+        </article>
+        <article class="card project-item" data-category="cpp">
+          <img src="images/cpp.jpg" alt="رسم لمحرر أكواد به سطور ملونة" width="800" height="450">
+          <span class="tag">C++‎</span>
+          <h3>برامج أساسيات C++‎</h3>
+          <p>تمارين على الشروط والحلقات وأولويات العمليات وتتبع المخرجات.</p>
+          <a href="project-detail.html?id=cpp" class="text-link">عرض التفاصيل</a>
+        </article>
+        <article class="card project-item" data-category="web">
+          <img src="images/form.jpg" alt="رسم لنموذج تواصل به حقول وزر إرسال" width="800" height="450">
+          <span class="tag">Web</span>
+          <h3>نموذج تواصل تفاعلي</h3>
+          <p>تحقق فوري من الحقول وصيغة البريد مع رسائل خطأ واضحة.</p>
+          <a href="project-detail.html?id=form" class="text-link">عرض التفاصيل</a>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Team ICT - جامعة برج العرب التكنولوجية</p>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عنا</a>
+        <a href="projects.html">المشاريع</a>
+        <a href="project-detail.html">تفاصيل المشروع</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="أرسل رسالتك إلى فريق Team ICT من خلال نموذج التواصل.">
+  <title>Team ICT | تواصل معنا</title>
+  <link rel="icon" href="images/web.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Team ICT</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="القائمة" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">عنا</a></li>
+          <li><a href="projects.html">المشاريع</a></li>
+          <li><a href="project-detail.html">تفاصيل المشروع</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle">الوضع الليلي</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="page-title">تواصل معنا</h1>
+      <div class="two-grid">
+        <section class="card">
+          <h2>بيانات الفريق</h2>
+          <ul class="list">
+            <li>الاسم: خالد حلمي فتحي محمد</li>
+            <li>الجامعة: برج العرب التكنولوجية</li>
+            <li>القسم: تكنولوجيا المعلومات والاتصالات</li>
+            <li>المجموعة: G3 C4</li>
+          </ul>
+        </section>
+        <form class="card" id="contactForm" novalidate>
+          <label for="fullName">الاسم الكامل</label>
+          <input type="text" id="fullName">
+          <small class="error" id="fullNameError"></small>
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" dir="ltr">
+          <small class="error" id="emailError"></small>
+          <label for="message">الرسالة (10 أحرف على الأقل)</label>
+          <textarea id="message" rows="5"></textarea>
+          <small class="error" id="messageError"></small>
+          <button type="submit" class="btn">إرسال</button>
+          <p class="success" id="formSuccess" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Team ICT - جامعة برج العرب التكنولوجية</p>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عنا</a>
+        <a href="projects.html">المشاريع</a>
+        <a href="project-detail.html">تفاصيل المشروع</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
